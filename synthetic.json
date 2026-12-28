@@ -1,0 +1,12 @@
+{
+  "locks": [
+    {"id": "lap-time-index", "start_ms": 12, "end_ms": 32},
+    {"id": "source-tags", "start_ms": 50, "end_ms": 54}
+  ],
+  "writes": [
+    {"id": "A-lap-4", "arrival_ms": 0, "service_ms": 6, "budget_ms": 10},
+    {"id": "B-lap-4", "arrival_ms": 10, "service_ms": 5, "budget_ms": 12},
+    {"id": "A-lap-5", "arrival_ms": 25, "service_ms": 6, "budget_ms": 12},
+    {"id": "B-lap-5", "arrival_ms": 34, "service_ms": 7, "budget_ms": 16}
+  ]
+}
